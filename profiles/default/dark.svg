@@ -336,11 +336,11 @@
       </g>
 
       <text font-family="'JetBrains Mono', monospace" font-size="13" font-weight="500" fill="#e6edf3" font-style="italic">
-        <tspan x="58" y="94">“It&apos;s not a bug – it&apos;s an</tspan><tspan x="58" y="114">undocumented feature.”</tspan>
+        <tspan x="58" y="94">“Make it work, make it right,</tspan><tspan x="58" y="114">make it fast.”</tspan>
       </text>
 
       <text x="344" y="152" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#8b949e" letter-spacing="0.5">
-        — Anonymous
+        — Kent Beck
       </text>
 
       <circle cx="346" cy="62" r="3" fill="#c5ff4a" opacity="0.9" />
